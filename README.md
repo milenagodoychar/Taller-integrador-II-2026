@@ -4,19 +4,19 @@
 
 \## Integrantes del Grupo
 
-\- \[Paulina Carignani]
+\- \Paulina Carignani
 
-\- \[Josefina Beale]
+\- \Josefina Beale
 
-\- \[Guadalupe Perez Frias] 
+\- \Guadalupe Perez Frias 
 
-\- \[Julieta Lamas] 
+\- \Julieta Lamas
 
-\- \[Paula Quintana] 
+\- \Paula Quintana
 
-\- \[Ana Gallardo] 
+\- \Ana Gallardo
 
-\- \[Milena Godoy Char]
+\- \Milena Godoy Char
 
 
 
